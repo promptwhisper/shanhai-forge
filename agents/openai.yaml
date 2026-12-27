@@ -1,0 +1,4 @@
+interface:
+  display_name: "山海造境 · Shanhai Forge"
+  short_description: "设计玩法与关卡，打磨角色、视听和操作，完成手机与电脑实机验收"
+  default_prompt: "用 $shanhai-forge 制作一款原创游戏。先让核心动作和一个代表场景可玩，再完善关卡、角色表演、声画与交付验证。"
